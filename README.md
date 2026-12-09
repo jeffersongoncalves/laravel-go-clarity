@@ -2,6 +2,10 @@
 
 # Laravel Go Clarity
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-clarity?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-clarity/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-clarity/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-clarity/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-clarity?style=flat-square)](LICENSE.md)
+
 [Microsoft Clarity](https://clarity.microsoft.com) tracking script for [Laravel for Go](https://laravel.com/go), with the project ID stored in the database: change it without a deploy.
 
 Go port of [jeffersongoncalves/laravel-clarity](https://github.com/jeffersongoncalves/laravel-clarity). The settings live in the same `settings` rows (group `clarity`), through [laravel-go-settings](https://github.com/jeffersongoncalves/laravel-go-settings), so a PHP app and a Go app can share them.
